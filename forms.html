@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    
+<form>
+    <fieldset>
+    <legend>Veritas University Orienation Portal</legend>
+    <div>
+    <label for "fullname">Full Name:</label>
+    <input type="text" placeholder="Enter your full name" name="fullname" required>
+    </div><br>
+
+    <div>
+        <label for="Matric. No">Matric. No:</label>
+        <input type="text" placeholder="Enter your Matric. No" name="Matric. No" required><br><br>
+    </div>
+
+    <div>
+    <label for = "email">Email:</label>
+    <input type="email" placeholder="Enter your email" name="email">
+    </div><br>
+
+    <div>
+        <label for = "age">Age:</label>
+        <input type="number" placeholder="Enter your Age" name="age">
+    </div>
+
+     <div>
+        <p>Gender:</p>
+        <label for="male-gender">Male</label>
+        <input type="radio" name="male-gender">
+
+        <span>
+            <label for="female-gender">Female</label>
+            <input type="radio" name="female-gender">
+        </span>
+     </div><br>
+
+     <div>
+        <label for="Date of Birth">DOB:</label>
+        <input type="date" id="date" name="date" required><br><br>
+     </div>
+
+      <div>
+        <label for="">Faculty</label>
+        <select name="Faculty" id=""> Faculty
+        <option value="">Natural and Applied Sciences</option>
+        <option value="">Health Sciences</option>
+        <option value="">Engineering</option>
+        </select>
+     </div>
+
+        <p>Document Submitted:</p>
+        <label for="admission letter">Admission Letter</label>
+        <input type="checkbox" id="admission" name="admission letter" value="Admission Letter">
+
+         <label for="payment">Payment receipt</label>
+        <input type="checkbox"  id="receipt" name="Payment" value="Payment Receipt"><br><br>
+
+        <label for="Passport Upload">Passport Upload:</label>
+        <input type="file" name="file"><br>
+
+
+    <div>
+        <label for="textarea">Additional Information</label><br>
+        <textarea name="" id=""></textarea>
+     </div>
+
+     <input type="submit" value="Submit">
+     <input type="reset" value="Clear"><br>
+
+     </fieldset>
+    </form>
+</body>
+</html>
